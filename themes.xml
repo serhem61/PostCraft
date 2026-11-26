@@ -1,0 +1,160 @@
+<resources>
+    <!-- Base Application Theme (Dark) -->
+    <style name="Theme.PostCraft" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorPrimaryVariant">@color/brand_primary_variant</item>
+        <item name="colorPrimaryContainer">@color/brand_primary_variant</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorOnPrimaryContainer">@android:color/white</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/brand_secondary</item>
+        <item name="colorSecondaryVariant">@color/brand_secondary_variant</item>
+        <item name="colorSecondaryContainer">@color/brand_secondary_variant</item>
+        <item name="colorOnSecondary">@color/surface_dark</item>
+        <item name="colorOnSecondaryContainer">@color/surface_dark</item>
+
+        <!-- Surface Colors -->
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorSurfaceVariant">@color/surface_dark_variant</item>
+        <item name="colorSurfaceContainer">@color/surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_container_high</item>
+        <item name="colorOnSurface">@color/text_primary_dark</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_dark</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/error</item>
+        <item name="colorErrorContainer">#3D1A1A</item>
+        <item name="colorOnError">@android:color/white</item>
+        <item name="colorOnErrorContainer">#FFDADA</item>
+
+        <!-- Outline -->
+        <item name="colorOutline">@color/border_dark</item>
+        <item name="colorOutlineVariant">@color/border_dark</item>
+
+        <!-- Shape -->
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.PostCraft.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.PostCraft.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.PostCraft.Large</item>
+
+        <!-- Window -->
+        <item name="android:windowBackground">@color/surface_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Typography -->
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.PostCraft.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.PostCraft.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.PostCraft.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.PostCraft.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.PostCraft.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.PostCraft.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.PostCraft.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.PostCraft.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.PostCraft.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.PostCraft.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.PostCraft.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.PostCraft.LabelSmall</item>
+    </style>
+
+    <!-- No Action Bar Variant -->
+    <style name="Theme.PostCraft.NoActionBar" parent="Theme.PostCraft">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Shape Appearances -->
+    <style name="ShapeAppearance.PostCraft.Small" parent="ShapeAppearance.Material3.Small">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.PostCraft.Medium" parent="ShapeAppearance.Material3.Medium">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <style name="ShapeAppearance.PostCraft.Large" parent="ShapeAppearance.Material3.Large">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <!-- Text Appearances (Arabic-friendly) -->
+    <style name="TextAppearance.PostCraft.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">@font/arabic_bold</item>
+        <item name="android:fontFamily">@font/arabic_bold</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/arabic_bold</item>
+        <item name="android:fontFamily">@font/arabic_bold</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/arabic_semibold</item>
+        <item name="android:fontFamily">@font/arabic_semibold</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/arabic_semibold</item>
+        <item name="android:fontFamily">@font/arabic_semibold</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/arabic_medium</item>
+        <item name="android:fontFamily">@font/arabic_medium</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/arabic_medium</item>
+        <item name="android:fontFamily">@font/arabic_medium</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/arabic_regular</item>
+        <item name="android:fontFamily">@font/arabic_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingExtra">4sp</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/arabic_regular</item>
+        <item name="android:fontFamily">@font/arabic_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingExtra">3sp</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/arabic_regular</item>
+        <item name="android:fontFamily">@font/arabic_regular</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/arabic_medium</item>
+        <item name="android:fontFamily">@font/arabic_medium</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/arabic_medium</item>
+        <item name="android:fontFamily">@font/arabic_medium</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="TextAppearance.PostCraft.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/arabic_regular</item>
+        <item name="android:fontFamily">@font/arabic_regular</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+</resources>
